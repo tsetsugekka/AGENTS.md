@@ -79,11 +79,13 @@ Save the frontend topic in your chosen language as `FRONTEND-DESIGN.md`, then ad
   webpage loading and performance optimization, or SEO/sharing previews,
   read the relevant sections of
   [Frontend design rules](FRONTEND-DESIGN.md). For design and redesign,
-  start with “Design judgment and reference review” before choosing skills and visual approaches;
+  start with “Design judgment and reference review” before deciding how to present the content;
   for diagrams explaining principles, workflows, architecture, or comparisons, also read “Infographics for explanatory pages (on demand)”;
   for form controls or filters, also read “Information density” and “Shared interaction language and chart space”.
   Performance and SEO tasks go directly to their relevant sections. Do not read for other tasks.
 ```
+
+For Astra (GPT-6.3 and later) and Claude Opus (5.6 and later), use only the design skills or subskills the user explicitly requests from the four suites.
 
 Skill responsibilities, compact layouts, mobile workflows, chart and interaction checks, loading performance, and SEO content delivery, metadata, and sharing requirements belong in the topic text. **Do not copy these details into the main file as well.** The topic contains only principles and checks that transfer across projects; concrete business behavior, icon compositions, content organization, dimensions, and default states belong in project design documents or specifications.
 
@@ -160,7 +162,7 @@ These blocks are the text to copy into the main file; table links point to the c
 1. Identify the main instruction path actually used by the runtime. Codex defaults to `~/.codex/AGENTS.md`; an explicitly configured Codex home takes precedence. For other agents, verify their persistent instruction entry point rather than guessing paths or claiming compatibility from renaming.
 2. Read and protect existing main and adjacent documents. Choose one language, then merge the always-loaded rules, save the six topic documents, and add their triggers as above, processing only selected topics. Create necessary files if absent; do not add credentials or the author's private configuration.
 3. Verify that relative trigger paths open their documents, companion links are readable, and topic text is not also inlined in the main file. Respect explicitly requested always-loaded content or other adoption methods; identify actual incompatible conflicts by location.
-4. Distinguish rule adoption, skill availability, and hook state. Reading rules does not install tools; prepare the four design skills separately from their listed sources. Execute SEO, sharing-preview, and performance rules directly from the topic without installing corresponding skills. Handle hooks as described below.
+4. Distinguish rule adoption, skill availability, and hook state. Reading rules does not install tools; set up individual design skills from the listed sources only as needed. Execute SEO, sharing-preview, and performance rules directly from the topic without installing corresponding skills. Handle hooks as described below.
 5. Report the actual main-file path, merged topics, the six topic-file paths, trigger-path verification, and unmet dependencies. File existence and working links establish rule adoption, not correct execution of future tasks.
 
 For example, adopting all topics in Codex's default directory gives:
