@@ -79,7 +79,7 @@
   設計・改版では「设计判断与参考校准」（英語版は “Design judgment and reference review”）を先に読み、表現方法を決める。
   原理・流れ・構造・比較を説明する図を扱う場合は「说明类页面的信息图表达（按需）」
   （英語版は “Infographics for explanatory pages (on demand)”）も読む。
-  フォーム部品やフィルターを扱う場合は「信息密度」と「共享交互语言与图表空间」
+  フォーム部品、フィルター、ボタンの状態、スクロールバーを扱う場合は「信息密度」と「共享交互语言与图表空间」
   （英語版は “Information density” と “Shared interaction language and chart space”）も読む。
   性能・SEOの作業では対応する章を直接読む。
   それ以外の作業では読まない。

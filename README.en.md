@@ -81,7 +81,7 @@ Save the frontend topic in your chosen language as `FRONTEND-DESIGN.md`, then ad
   [Frontend design rules](FRONTEND-DESIGN.md). For design and redesign,
   start with “Design judgment and reference review” before deciding how to present the content;
   for diagrams explaining principles, workflows, architecture, or comparisons, also read “Infographics for explanatory pages (on demand)”;
-  for form controls or filters, also read “Information density” and “Shared interaction language and chart space”.
+  for form controls, filters, button states, or scrollbars, also read “Information density” and “Shared interaction language and chart space”.
   Performance and SEO tasks go directly to their relevant sections. Do not read for other tasks.
 ```
 
